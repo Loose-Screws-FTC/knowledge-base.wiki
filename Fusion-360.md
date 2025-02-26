@@ -1,6 +1,6 @@
 # Fusion 360
 ## Installation
-In robotics, we design using a software called Autodesk Fusion 360. Fusion is great.
+In robotics, we design using a software called Autodesk Fusion 360. Installation can be a bit tricky, so here is a quick guide.
 
 Look up Autodesk Fusion Student, or just click [this](https://www.autodesk.com/education/edu-software/fusion). 
 <img width="1920" alt="Screenshot 2025-02-25 at 6 04 08 PM" src="https://github.com/user-attachments/assets/765baca3-6d06-4ec9-a8bb-8cdbfa1fb0ae" />
@@ -10,7 +10,8 @@ Click Download Autodesk Fusion, then the Student button.
 
 Fill out the required information, and submit. You may be required to submit a transcript, which can on occasion be found at Course History on StudentVUE. Click Unofficial Transcript and download it. Upload to the Fusion website. (Redact your information, all that they need is your name, the school’s name, and the date.)
 <img width="1920" alt="Screenshot 2025-02-25 at 6 12 02 PM" src="https://github.com/user-attachments/assets/f62a99ee-cb20-4fb0-b7ec-95f59d1eba0e" />
-![grader status](https://github.com/user-attachments/assets/a23e506e-756b-4a70-b5d4-b1f54b45a058)
+![image](https://github.com/user-attachments/assets/961ba542-4755-4342-ad96-0be6e2036dcb)
+
 
 
 You will receive an email from Autodesk, and once you have an account. Now, you go back to the homepage of Autodesk and sign in.
