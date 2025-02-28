@@ -1,4 +1,4 @@
-# Welcome to the Loose Screws Knowledge Base! Thanks for joining us. Your young blood will satiate our thirst for now. You will have to pay up, so rich people only jk!
+# Welcome to the Loose Screws Knowledge Base! Thanks for joining us.
 
 We have 2 teams: the Sassy Chassis, the rookie team, and the Loose Screws, the veteran team.
 
@@ -12,10 +12,4 @@ The Sassy Chassis is generally for the newer people who have not done FTC (First
 
 <img width="297" alt="Screenshot 2025-02-27 at 6 16 18 PM" src="https://github.com/user-attachments/assets/d045f2fd-e9e2-45dc-bb86-944188f8c024" />
 
-The Loose Screws is mainly for the people who have been doing FTC for more than 2 years or have a big engineering background and know what they have to do for the FTC season. Some of this team teaches the newbies how to do stuff since they have enough experience to do so.  
-
-
-
-
-
-
+The Loose Screws is mainly for the people who have been doing FTC for more than 2 years or have a long engineering background and know what they have to do for the FTC season. Some of this team teaches the newbies how to do stuff since they have enough experience to do so. This team teaches the rookie team important skills for their robot.
