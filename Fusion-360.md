@@ -27,7 +27,7 @@ Click the download fusion button, and select the student subscription plan
 Now, just click the download Fusion (explicitly called Fusion) button, and download the app.
 <img width="700" alt="Screenshot 2025-02-25 at 6 37 30 PM" src="https://github.com/user-attachments/assets/9e293699-8311-45f7-b0c7-85dfbbf181bd" />
 
-##Using Fusion
+## Using Fusion
 
 If you are interested in learning more about Fusion 360, there are some very helpful resources [here](https://www.autodesk.com/learn/ondemand/collection/self-paced-learning-for-fusion). It's recommended that you follow at least some of them, but admittedly, these tutorials can be long. Try to get as much information as you need.
 
