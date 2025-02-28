@@ -45,3 +45,7 @@ Dropping stuff leads to breaking stuff. Don't do it.
 ## Have CAD designs
 
 Having CAD designs always allows you to test your designs, and make sure they are physically possible. Learn more about CAD under the Fusion 360 tab,
+
+## Engineering Portfolio
+
+The engineering portfolio is a summary of everything we did over the season. They are submitted to the judges during robotics competitions after the qualifier seasons. The engineering portfolio includes sections about individual roles, how the team developed over the season (teamwork, CAD, technical skills, etc.) and an engineering section covering the season timeline, an overview of the robot, and our CAD designs. There is also a programming section with overviews of the tele-operation code and the autonomous code. We also have a section on the outreach we did (read outreach section). Last year, most people didn't do much work on the portfolio, which left some people having to do all the work. We would like more people to work on it this year. Having a good enough engineering portfolio can get you awards (like we did last year!).
